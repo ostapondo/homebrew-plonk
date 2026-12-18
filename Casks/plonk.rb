@@ -1,6 +1,6 @@
 cask "plonk" do
-  version "0.4.3"
-  sha256 "d09c8b5df5c29cb4a78bbcf495ec1469da01994a4450e394060b0e7c45331d16"
+  version "0.4.4"
+  sha256 "5f8073b4b232b0ed7de0f3dcb75ee936f320dfda6851f015251e28c2450a2da7"
 
   url "https://github.com/ostapondo/plonk/releases/download/v#{version}/Plonk-#{version}.zip"
   name "Plonk"
