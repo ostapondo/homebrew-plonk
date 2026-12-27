@@ -20,9 +20,8 @@ cask "plonk" do
   # a build it has never seen, and what replaces it is the attestation in the
   # caveats below, which ties this exact archive to the commit and the workflow
   # run that produced it. That is a stronger claim, but only if it gets run.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Plonk.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Plonk.app"]
   end
 
   zap trash: "~/Library/Application Support/Plonk"
