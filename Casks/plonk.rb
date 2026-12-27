@@ -1,13 +1,13 @@
 cask "plonk" do
-  version "0.4.4"
-  sha256 "5f8073b4b232b0ed7de0f3dcb75ee936f320dfda6851f015251e28c2450a2da7"
+  version "0.4.5"
+  sha256 "c74e08849fbabe2e5b10716fa21842ee1cec92a1fa8e768add0dba7920d11876"
 
   url "https://github.com/ostapondo/plonk/releases/download/v#{version}/Plonk-#{version}.zip"
   name "Plonk"
   desc "Menu bar utilities: window zones, workspaces, OCR, keep-awake, screenshots"
   homepage "https://ostapondo.github.io/Plonk/"
 
-  depends_on macos: :ventura
+  depends_on macos: :sequoia
 
   app "Plonk.app"
 
